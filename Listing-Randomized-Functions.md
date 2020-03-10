@@ -28,8 +28,10 @@ Following are the char functions:
 |DeepState_CStrUpToLen() |size_t max_length,char* allowed| char*           |
 
 Following are the Symbolic functions:
-| __FunctionName__       | __List_Of_Arguments__         | __Return_Type__ |
-|------------------------|-------------------------------|-----------------|
-|
-|
-|
+| __FunctionName__            | __List_Of_Arguments__         | __Return_Type__ |
+|-----------------------------|-------------------------------|-----------------|
+|DeepState_IsSymbolicUInt()   |       void                    | uint32_t             
+|DeepState_IsSymbolicInt()    |       void                    | int
+|DeepState_IsSymbolicUInt64() |       void                    | uint64_t
+|DeepState_IsSymbolicDouble() |       void                    | double 
+|DeepState_IsSymbolicFloat()  |       void                    | float
