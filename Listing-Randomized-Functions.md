@@ -27,3 +27,9 @@ Following are the char functions:
 |DeepState_CStr_C()      |size_t length                  | char*           |
 |DeepState_CStrUpToLen() |size_t max_length,char* allowed| char*           |
 
+Following are the Symbolic functions:
+| __FunctionName__       | __List_Of_Arguments__         | __Return_Type__ |
+|------------------------|-------------------------------|-----------------|
+|
+|
+|
